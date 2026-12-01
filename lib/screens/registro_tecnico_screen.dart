@@ -7,8 +7,7 @@ import 'widgets/ui_components.dart';
 /// Registro técnico de la app (PB12). Visible solo para administración.
 /// Muestra eventos ya saneados: no contiene datos personales ni credenciales.
 class RegistroTecnicoScreen extends StatefulWidget {
-  const RegistroTecnicoScreen({super.key, RegistroTecnico? registro})
-    : _registro = registro;
+  const RegistroTecnicoScreen({super.key, this._registro});
 
   final RegistroTecnico? _registro;
 
